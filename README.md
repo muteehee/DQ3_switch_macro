@@ -11,10 +11,11 @@ Nintendo Switch 版『ドラゴンクエストIII そして伝説へ…』で、
 
 ## Arduino に書き込む
 
-1. Arduino IDE のライブラリマネージャーから `ArduinoSTL` をインストールします。
-2. [SwitchControlLibrary v1.0.0 の ZIP](https://github.com/celclow/SwitchControlLibrary/archive/refs/tags/v1.0.0.zip) をダウンロードし、Arduino IDE の「スケッチ → ライブラリをインクルード → .ZIP 形式のライブラリをインストール」から追加します。このスケッチは v1.0.0 の API を使用します。
-3. [ライブラリの設定手順](https://github.com/celclow/SwitchControlLibrary/tree/v1.0.0#使い方)に沿って、選んだボードの USB VID を `0x0f0d`、PID を `0x0092` に設定します。`boards.txt` の場所と設定項目はボードパッケージによって異なります。
-4. リポジトリをクローンするか ZIP でダウンロードし、[DQ3_auto_leveling.ino](DQ3_auto_leveling/DQ3_auto_leveling.ino) を Arduino IDE で開きます。使用中のボードとポートを選んで書き込みます。
+1. Leonardo を使う場合は、Arduino IDE のボードマネージャーで `Arduino AVR Boards` の **1.8.3** を選んでインストールします。現行の 1.8.8 では `ArduinoSTL` とリンク時に衝突します。
+2. ライブラリマネージャーで `ArduinoSTL` の **1.3.3** をインストールします。
+3. [SwitchControlLibrary v1.0.0 の ZIP](https://github.com/celclow/SwitchControlLibrary/archive/refs/tags/v1.0.0.zip) をダウンロードし、Arduino IDE の「スケッチ → ライブラリをインクルード → .ZIP 形式のライブラリをインストール」から追加します。このスケッチは v1.0.0 の API を使用します。
+4. [ライブラリの設定手順](https://github.com/celclow/SwitchControlLibrary/tree/v1.0.0#使い方)に沿って、選んだボードの USB VID を `0x0f0d`、PID を `0x0092` に設定します。`boards.txt` の場所と設定項目はボードパッケージによって異なります。
+5. リポジトリをクローンするか ZIP でダウンロードし、[DQ3_auto_leveling.ino](DQ3_auto_leveling/DQ3_auto_leveling.ino) を Arduino IDE で開きます。使用中のボードとポートを選んで書き込みます。
 
 ## ゲームで使う
 
